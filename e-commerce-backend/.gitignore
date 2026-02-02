@@ -1,0 +1,41 @@
+# ===== Go binaries =====
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# ===== Go test binaries =====
+*.test
+
+# ===== Go coverage =====
+*.out
+
+# ===== Go workspace =====
+go.work
+go.work.sum
+
+# ===== Build folders =====
+/bin/
+/build/
+/dist/
+
+# ===== Vendor (optional) =====
+/vendor/
+
+# ===== Environment variables =====
+.env
+.env.*
+
+# ===== IDE / Editor =====
+.vscode/
+.idea/
+*.swp
+
+# ===== OS files =====
+.DS_Store
+Thumbs.db
+
+# ===== Logs =====
+*.log
+
